@@ -1,0 +1,7 @@
+interface:
+  display_name: "Obsidian CLI"
+  short_description: "Work with Obsidian vaults from Codex"
+  default_prompt: "Use $obsidian-cli to search my vault for notes about a topic and summarize the relevant files."
+
+policy:
+  allow_implicit_invocation: true
